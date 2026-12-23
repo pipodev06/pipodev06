@@ -1,111 +1,62 @@
-<!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&height=280&color=0:0B1622,50:0F2D4A,100:1A5276&text=Pipo%20Dev&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Code.%20Build.%20Ship.&descAlignY=58&descSize=22"/>
+<img width="100%" alt="Pipo Dev: código libre, con Rust y TypeScript" src="https://capsule-render.vercel.app/api?type=shark&height=260&color=0:0B1622,50:0F2D4A,100:1A5276&text=Pipo%20Dev&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=C%C3%B3digo%20libre%2C%20con%20Rust%20y%20TypeScript&descAlignY=58&descSize=20"/>
 
-<br>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&pause=3000&color=5DADE2&center=true&vCenter=true&width=900&lines=Desarrollador+Full-Stack;Backend+%2B+Cloud+Architecture;Linux+%2B+Docker+%2B+PostgreSQL;Node.js+%2B+TypeScript+%2B+React" />
-
-<br><br>
-
-<a href="https://github.com/pipodev06">
-  <img src="https://img.shields.io/github/followers/pipodev06?style=for-the-badge&logo=github&label=Followers&color=1A5276&labelColor=0B1622"/>
-</a>
-
-<a href="https://github.com/pipodev06">
-  <img src="https://img.shields.io/github/stars/pipodev06?style=for-the-badge&logo=github&label=Stars&color=0F2D4A&labelColor=0B1622"/>
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=pipodev06&style=for-the-badge&color=1A5276&label=Visitas"/>
+<img alt="Aplicaciones de escritorio en Rust, aplicaciones web en TypeScript, software libre y pingüinos" src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=2500&color=5DADE2&center=true&vCenter=true&width=700&lines=Aplicaciones+de+escritorio+en+Rust;Aplicaciones+web+en+TypeScript;Software+libre+y+ping%C3%BCinos" />
 
 </div>
 
----
+## Sobre mí
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Sobre mí
+Desarrollo aplicaciones de escritorio con **Rust** y aplicaciones web con **TypeScript**. Me gusta el software libre: publico mis proyectos con licencia MIT para que cualquiera pueda usarlos, estudiarlos y mejorarlos.
 
-Desarrollador Full-Stack enfocado en backend moderno, APIs escalables, automatización y seguridad informática. Trabajo con arquitecturas robustas, Linux y tecnologías cloud.
+También me gustan los pingüinos, sobre todo uno.
 
----
-
-# <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> Stack Tecnológico
-
-<div align="center">
-
-### 🖥️ Frontend
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap,html,css,js,ts&theme=dark" />
-
-<br><br>
-
-### ⚙️ Backend
-<img src="https://skillicons.dev/icons?i=nodejs,kotlin,firebase,supabase,prisma,rust&theme=dark" />
-
-<br><br>
-
-### 🗄️ Base de Datos
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,sqlite&theme=dark" />
-
-<br><br>
-
-### ☁️ DevOps & Herramientas
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,git,github,postman,bash,pnpm,vscode&theme=dark" />
-
-</div>
-
----
-
-# <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="28"> Especialización
-
-<div align="center">
-
-| Backend | Frontend | Infraestructura | Seguridad |
-|:---:|:---:|:---:|:---:|
-| REST APIs | React Ecosystem | Linux + Docker | Hardening |
-| Node.js + TS | TailwindCSS | Cloud & CI/CD | OSINT |
-| PostgreSQL | UI Moderna | Automatización | API Security |
-
-</div>
-
----
-
-# <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="28"> Filosofía
-
-<div align="center">
-
-```txt
-Arquitectura Limpia
-Sistemas Escalables
-Seguridad por Diseño
-Automatización
-Rendimiento Primero
+```text
+       .--.          pipo@dev
+      |o_o |         --------
+      |:_/ |         Lenguajes    Rust, TypeScript
+     //   \ \        Escritorio   Tauri
+    (|     | )       Web          React, Next.js
+   /'\_   _/`\       Datos        PostgreSQL, SQLite
+   \___)=(___/       Licencia     MIT
+                     Mascota      Tux
 ```
 
-</div>
+## Proyectos
 
----
+### [FastVNC](https://github.com/pipodev06/fastvnc)
 
-# <img src="https://media.giphy.com/media/jRf5fsn8G6YaogAWxn/giphy.gif" width="28"> GitHub Stats
+Escritorio remoto para la red local, con video H.264 cifrado con TLS 1.3. Sin cuentas ni servicios en la nube.
+
+`Rust` `Tauri` `React`
+
+### [Beakli](https://github.com/pipodev06/beakli)
+
+35 herramientas web para PDF, imágenes, texto y OCR, más calculadoras laborales de Perú. La mayoría procesa los archivos en el navegador, sin subirlos.
+
+`TypeScript` `React` `Supabase`
+
+### [Panel de scraping](https://github.com/pipodev06/web-scraping)
+
+Pegas una URL y obtienes sus enlaces, imágenes, videos, archivos y HTML, con exportación a JSON y CSV.
+
+`TypeScript` `Next.js` `Playwright`
+
+## Tecnologías
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=pipodev06&theme=github-dark-blue&hide_border=true&background=0B1622&stroke=0F2D4A&ring=5DADE2&fire=1A5276&currStreakLabel=5DADE2"/>
+<img alt="Rust, Tauri, TypeScript, React, Next.js, Tailwind CSS, Node.js, Supabase, PostgreSQL, SQLite, Docker, Linux, Bash y Git" src="https://skillicons.dev/icons?i=rust,tauri,ts,react,nextjs,tailwind,nodejs,supabase,postgres,sqlite,docker,linux,bash,git&theme=dark&perline=7" />
 
 <br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pipodev06/pipodev06/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pipodev06/pipodev06/output/github-contribution-grid-snake.svg"/>
-  <img alt="snake animation" src="https://raw.githubusercontent.com/pipodev06/pipodev06/output/github-contribution-grid-snake.svg"/>
+  <img alt="Serpiente que recorre mis contribuciones en GitHub" src="https://raw.githubusercontent.com/pipodev06/pipodev06/output/github-contribution-grid-snake.svg"/>
 </picture>
 
-</div>
-
----
-
-<!-- FOOTER -->
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&height=170&section=footer&color=0:1A5276,50:0F2D4A,100:0B1622"/>
+<sub>Todavía no hay versión con pingüino.</sub>
 
 </div>
