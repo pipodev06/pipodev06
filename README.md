@@ -57,6 +57,4 @@ Pegas una URL y obtienes sus enlaces, imágenes, videos, archivos y HTML, con ex
   <img alt="Serpiente que recorre mis contribuciones en GitHub" src="https://raw.githubusercontent.com/pipodev06/pipodev06/output/github-contribution-grid-snake.svg"/>
 </picture>
 
-<sub>Todavía no hay versión con pingüino.</sub>
-
 </div>
