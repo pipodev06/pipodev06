@@ -1,6 +1,9 @@
 <div align="center">
 
-<img width="100%" alt="Pipo Dev: código libre, con Rust y TypeScript" src="https://capsule-render.vercel.app/api?type=shark&height=260&color=0:0B1622,50:0F2D4A,100:1A5276&text=Pipo%20Dev&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=C%C3%B3digo%20libre%2C%20con%20Rust%20y%20TypeScript&descAlignY=58&descSize=20"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="imagenes/banner-oscuro.svg">
+  <img src="imagenes/banner.svg" alt="Pipo Dev: código libre, con Rust y TypeScript" width="100%">
+</picture>
 
 <img alt="Aplicaciones de escritorio en Rust, aplicaciones web en TypeScript, software libre y pingüinos" src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=2500&color=5DADE2&center=true&vCenter=true&width=700&lines=Aplicaciones+de+escritorio+en+Rust;Aplicaciones+web+en+TypeScript;Software+libre+y+ping%C3%BCinos" />
 
@@ -58,3 +61,8 @@ Pegas una URL y obtienes sus enlaces, imágenes, videos, archivos y HTML, con ex
 </picture>
 
 </div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="imagenes/pie-oscuro.svg">
+  <img src="imagenes/pie.svg" alt="Hecho por pipodev" width="100%">
+</picture>
