@@ -1,11 +1,16 @@
 <div align="center">
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="imagenes/banner-oscuro.svg">
   <img src="imagenes/banner.svg" alt="Pipo Dev: código libre, con Rust y TypeScript" width="100%">
 </picture>
+</p>
 
-<img alt="Aplicaciones de escritorio en Rust, aplicaciones web en TypeScript, software libre y pingüinos" src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=2500&color=5DADE2&center=true&vCenter=true&width=700&lines=Aplicaciones+de+escritorio+en+Rust;Aplicaciones+web+en+TypeScript;Software+libre+y+ping%C3%BCinos" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=2500&color=86B8B0&center=true&vCenter=true&width=700&lines=Aplicaciones+de+escritorio+en+Rust;Aplicaciones+web+en+TypeScript;Software+libre+y+ping%C3%BCinos">
+  <img alt="Aplicaciones de escritorio en Rust, aplicaciones web en TypeScript, software libre y pingüinos" src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&pause=2500&color=4F7F78&center=true&vCenter=true&width=700&lines=Aplicaciones+de+escritorio+en+Rust;Aplicaciones+web+en+TypeScript;Software+libre+y+ping%C3%BCinos">
+</picture>
 
 </div>
 
@@ -19,7 +24,7 @@ También me gustan los pingüinos, sobre todo uno.
        .--.          pipo@dev
       |o_o |         --------
       |:_/ |         Lenguajes    Rust, TypeScript
-     //   \ \        Escritorio   Tauri
+     //   \ \        Escritorio   Tauri, egui
     (|     | )       Web          React, Next.js
    /'\_   _/`\       Datos        PostgreSQL, SQLite
    \___)=(___/       Licencia     MIT
@@ -31,6 +36,18 @@ También me gustan los pingüinos, sobre todo uno.
 ### [FastVNC](https://github.com/pipodev06/fastvnc)
 
 Escritorio remoto para la red local, con video H.264 cifrado con TLS 1.3. Sin cuentas ni servicios en la nube.
+
+`Rust` `Tauri` `React`
+
+### [Krust](https://github.com/pipodev06/krust)
+
+Emulador de terminal para Windows con pestañas, paneles divididos y vista Git. Aún sin versión publicada.
+
+`Rust` `egui`
+
+### [UTPClass Downloader](https://github.com/pipodev06/utpclass_downloader)
+
+Descarga los materiales y grabaciones de tus cursos de UTP Class. App de escritorio para Windows.
 
 `Rust` `Tauri` `React`
 
