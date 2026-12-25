@@ -41,7 +41,7 @@ Escritorio remoto para la red local, con video H.264 cifrado con TLS 1.3. Sin cu
 
 ### [Krust](https://github.com/pipodev06/krust)
 
-Emulador de terminal para Windows con pestañas, paneles divididos y vista Git. Aún sin versión publicada.
+Emulador de terminal para Windows con pestañas, paneles divididos y vista Git. Con instalador y actualizaciones firmadas.
 
 `Rust` `egui`
 
